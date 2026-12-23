@@ -632,9 +632,11 @@
         'Todos',
         'Ceremonia y Protocolo',
         'Mandiles y Uniformes',
-        'Aplicaciones',
         'Escolar y Didáctico',
-        'Eventos y Mantelería'
+        'Aplicaciones',
+        'Navidad',
+        'Bolsos y Bolsas',
+        'Hogar y Eventos'
       ];
 
       // Colores institucionales disponibles para la vista previa de personalización
@@ -961,42 +963,56 @@
           shortDesc: 'Para desfiles, aniversarios y bodas de promoción, con letras, años y escudo.',
           fullDesc: 'Banderolas para desfiles de exalumnos, aniversarios y bodas de promoción. Tú eliges el texto, los años, el escudo y los colores.',
           options: ['Nombre de la promoción', 'Años y lema', 'Escudo', 'Color de tela y letras', 'Fleco o ribete', 'Medidas'],
-          photos: [['94', 'Liberación Nacional · Bodas de Oro'], ['03', 'San Francisco de la Paz · Bodas de Rubí'], ['75', 'Jóvenes del Nuevo Milenio · 1995-1999'], ['51', 'Jóvenes Líderes del Mañana · Bodas de Cristal']]
+          photos: [['94', 'Liberación Nacional · Bodas de Oro'], ['03', 'San Francisco de la Paz · Bodas de Rubí'], ['75', 'Jóvenes del Nuevo Milenio · 1995-1999'], ['51', 'Jóvenes Líderes del Mañana · Bodas de Cristal'], ['101', 'C.N. José A. Rázuri · Bodas de Brillante'], ['102', 'Club de Leones Pacasmayo · Bodas de Oro'], ['103', 'Club de Bibliotecarios Ricardo Palma']]
         },
         {
           id: 'estandartes', name: 'Estandartes Institucionales', category: 'Ceremonia y Protocolo',
           shortDesc: 'Para colegios, promociones e instituciones, con escudo, texto y fleco.',
           fullDesc: 'Estandartes para desfiles escolares, aniversarios y actos cívicos. Se confeccionan con el escudo, el nombre y los colores de tu institución.',
           options: ['Escudo institucional', 'Nombre y año', 'Colores oficiales', 'Forma y fleco', 'Medidas'],
-          photos: [['57', 'I.E.E. José Andrés Rázuri · Promoción 1957'], ['91', 'I.E.P. Angelitos de María']]
+          photos: [['57', 'I.E.E. José Andrés Rázuri · Promoción 1957'], ['91', 'I.E.P. Angelitos de María'], ['104', 'I.E.P. Blaise Pascal'], ['105', 'Banda de Música Antonio Raimondi'], ['106', 'G.O.L. Pacasmayo'], ['107', 'I.E.I. 178 Pacasmayo']]
         },
         {
           id: 'bandas-reina', name: 'Bandas de Reina y Miss', category: 'Ceremonia y Protocolo',
           shortDesc: 'Para reinados, aniversarios y celebraciones, con el título que tú elijas.',
           fullDesc: 'Bandas para reinados escolares, certámenes, aniversarios y celebraciones. Se personalizan con el título, el color y los adornos que prefieras.',
           options: ['Título o nombre', 'Tipo y color de letra', 'Color de la banda', 'Ribete', 'Adornos', 'Medidas'],
-          photos: [['26', 'Miss Cramer'], ['21', 'Cuatro modelos de banda'], ['81', 'Miss Carnaval'], ['58', 'Mejor Amiga'], ['65', 'Reina de Deporte']]
+          photos: [['26', 'Miss Cramer'], ['21', 'Cuatro modelos de banda'], ['81', 'Miss Carnaval'], ['58', 'Mejor Amiga'], ['65', 'Reina de Deporte'], ['110', 'Srta. Simpatía'], ['111', 'Tres modelos de banda'], ['112', 'Srta. Milagrina'], ['113', 'Miss Cachimbo y Miss Latino'], ['114', 'Bandas para certamen']]
+        },
+        {
+          id: 'bandas-autoridades', name: 'Bandas para Autoridades y Campeones', category: 'Ceremonia y Protocolo',
+          shortDesc: 'Para alcaldes y regidores escolares, concursos y campeonatos.',
+          fullDesc: 'Bandas con el cargo o el título del ganador, el logo de la institución y los colores que necesites.',
+          options: ['Cargo o título', 'Logo', 'Colores', 'Ribete o fleco', 'Medidas', 'Cantidad'],
+          photos: [['137', 'Alcalde 2026'], ['138', 'Reg. Comunicación y Tecnología'], ['139', 'Reg. Derechos del Niño'], ['140', 'Campeones de concurso de marinera']]
         },
         {
           id: 'banderines', name: 'Banderines Conmemorativos', category: 'Ceremonia y Protocolo',
-          svgType: 'banderin', paletteKey: 'ceremonia',
           shortDesc: 'Recuerdos institucionales con el nombre, el escudo y los colores que necesites.',
           fullDesc: 'Banderines para intercambios, reconocimientos, promociones y recuerdos institucionales, hechos según tu diseño.',
-          options: ['Forma', 'Escudo y lema', 'Colores', 'Medidas']
+          options: ['Forma', 'Escudo y lema', 'Colores', 'Medidas'],
+          photos: [['108', 'Eficiencia · Concurso Nacional de Escoltas'], ['109', 'Concurso de Escoltas · 26 aniversario']]
+        },
+        {
+          id: 'detentes', name: 'Detentes y Recuerdos Religiosos', category: 'Ceremonia y Protocolo',
+          shortDesc: 'Detentes con imagen, ribete dorado y cinta, para hermandades y fiestas patronales.',
+          fullDesc: 'Detentes con la imagen que elijas, adornos dorados y cinta. Para hermandades, fiestas patronales y recuerdos.',
+          options: ['Imagen', 'Color de tela y cinta', 'Ribete y adornos', 'Tamaño', 'Cantidad'],
+          photos: [['141', 'Virgen del Carmen'], ['142', 'Cristo crucificado'], ['143', 'Conjunto de banda y detente']]
         },
         {
           id: 'mandiles-pintura', name: 'Mandiles de Pintura (Profesoras y Niños)', category: 'Mandiles y Uniformes',
           shortDesc: 'Con nombre, insignia y figuras aplicadas, o en telas estampadas para niños.',
           fullDesc: 'Mandiles para profesoras y niños. Se personalizan con el nombre, la insignia del colegio y las figuras o el estampado que elijas.',
           options: ['Nombre', 'Insignia del colegio', 'Figuras aplicadas', 'Tela o estampado', 'Color del ribete', 'Talla'],
-          photos: [['30', 'Figuras geométricas'], ['74', 'Paleta de pintor'], ['98', 'Lápices de colores'], ['48', 'Estampado de sirenas'], ['69', 'Estampado de ositos'], ['73', 'Estampado azul']]
+          photos: [['30', 'Figuras geométricas'], ['74', 'Paleta de pintor'], ['98', 'Lápices de colores'], ['48', 'Estampado de sirenas'], ['69', 'Estampado de ositos'], ['73', 'Estampado azul'], ['115', 'Crayolas, con nombre'], ['116', 'Lápices sobre rojo'], ['117', 'Piecitos, con tirantes'], ['118', 'Verde con nombre e insignia'], ['119', 'Estampados de autos y triángulos'], ['120', 'Estampado rojo de autos'], ['121', 'Estampado morado de muñecas'], ['122', 'Estampado con bolsillos']]
         },
         {
           id: 'set-chef', name: 'Set de Mandil y Gorro de Chef', category: 'Mandiles y Uniformes',
           shortDesc: 'Mandil con gorro a juego y nombre, para talleres, ferias y actuaciones.',
           fullDesc: 'Conjunto de mandil y gorro para talleres de cocina, ferias y actuaciones escolares, con el nombre que indiques.',
           options: ['Nombre', 'Tela y color', 'Gorro a juego', 'Talla'],
-          photos: [['61', 'Set a cuadros rojo con nombre']]
+          photos: [['61', 'Set a cuadros rojo con nombre'], ['123', 'Set blanco y celeste con nombre']]
         },
         {
           id: 'chalecos', name: 'Chalecos Institucionales', category: 'Mandiles y Uniformes',
@@ -1006,53 +1022,137 @@
           photos: [['89', 'Chaleco amarillo con ribete azul']]
         },
         {
-          id: 'apli-noel', name: 'Aplicaciones de Papá Noel', category: 'Aplicaciones',
-          shortDesc: 'Figuras navideñas en tela acolchada, con contornos y detalles cosidos.',
-          fullDesc: 'Aplicaciones navideñas de Papá Noel en tela, con distintas caras, gorros y diseños. Dinos qué modelo te gusta o pide otro motivo.',
-          options: ['Modelo o motivo', 'Telas y colores', 'Tamaño', 'Cantidad'],
-          photos: [['33', 'Papá Noel gorro estampado'], ['45', 'Papá Noel gorro rojo'], ['01', 'Papá Noel en la chimenea'], ['14', 'Papá Noel de cuerpo entero'], ['37', 'Papá Noel gorro verde a cuadros'], ['34', 'Bota roja con Papá Noel'], ['09', 'Papá Noel gorro verde'], ['11', 'Papá Noel gorro con espirales'], ['12', 'Papá Noel gorro rojo con adornos'], ['08', 'Papá Noel gorro brillante']]
+          id: 'polos', name: 'Polos con Aplicaciones', category: 'Mandiles y Uniformes',
+          shortDesc: 'Polos con mariposas, flores y hojas aplicadas, con brillos y detalles.',
+          fullDesc: 'Polos de manga corta o larga con mariposas, flores y hojas aplicadas. Elige el motivo y los colores.',
+          options: ['Motivo', 'Color del polo', 'Manga corta o larga', 'Talla'],
+          photos: [['144', 'Mariposas turquesa'], ['145', 'Mariposas sobre naranja'], ['146', 'Flores lilas'], ['147', 'Hojas sobre negro'], ['148', 'Hojas sobre rojo'], ['149', 'Hojas negras sobre gris'], ['150', 'Mariposas sobre melón'], ['151', 'Ramas plateadas'], ['152', 'Manga larga con mariposas'], ['153', 'Manga larga con flores fucsias'], ['154', 'Manga larga con flores celestes'], ['155', 'Manga larga con flores doradas'], ['156', 'Manga larga con hojas de colores'], ['157', 'Manga larga negra con mariposas']]
         },
         {
-          id: 'apli-nieve', name: 'Aplicaciones de Muñecos de Nieve', category: 'Aplicaciones',
-          shortDesc: 'Muñecos de nieve en tela acolchada, con gorros y chalinas de varios colores.',
-          fullDesc: 'Aplicaciones navideñas de muñecos de nieve en tela, con distintos gorros, chalinas y poses. Dinos qué modelo te gusta o pide otro motivo.',
-          options: ['Modelo o motivo', 'Telas y colores', 'Tamaño', 'Cantidad'],
-          photos: [['36', 'Gorro y chalina verdes'], ['24', 'Muñeco patinando'], ['43', 'Sombrero de copa verde'], ['20', 'Sombrero rojo, saludando'], ['53', 'Sombrero guinda con espirales'], ['44', 'Cara con sombrero rojo'], ['42', 'Cara con gorro a rayas'], ['23', 'Muñequito con chaleco'], ['49', 'Muñequito sentado'], ['41', 'Sombrero verde a cuadros'], ['46', 'Sombrero rojo a cuadros'], ['13', 'Bota verde con muñeco de nieve']]
-        },
-        {
-          id: 'apli-adornos', name: 'Coronas, Campanas y Adornos', category: 'Aplicaciones',
-          shortDesc: 'Coronas, campanas, velas, flor de Navidad y más motivos navideños en tela.',
-          fullDesc: 'Aplicaciones con los adornos clásicos de Navidad en tela. Dinos qué modelo te gusta o pide otro motivo.',
-          options: ['Modelo o motivo', 'Telas y colores', 'Tamaño', 'Cantidad'],
-          photos: [['04', 'Flor de Navidad'], ['40', 'Corona navideña'], ['19', 'Campanas con lazo'], ['52', 'Árbol de Navidad'], ['56', 'Dos velas'], ['50', 'Bastón de caramelo'], ['39', 'Corona de tela brillante'], ['16', 'Campana con acebo'], ['38', 'Vela con lazo verde']]
-        },
-        {
-          id: 'apli-otros', name: 'Renos, Ángel y Casita', category: 'Aplicaciones',
-          shortDesc: 'Más personajes y figuras navideñas en tela acolchada.',
-          fullDesc: 'Aplicaciones de renos, ángel y casita navideña en tela. Dinos qué modelo te gusta o pide otro motivo.',
-          options: ['Modelo o motivo', 'Telas y colores', 'Tamaño', 'Cantidad'],
-          photos: [['31', 'Reno con chalina'], ['28', 'Reno blanco'], ['15', 'Ángel'], ['32', 'Casita navideña']]
+          id: 'fiesta', name: 'Vestidos y Prendas de Fiesta', category: 'Mandiles y Uniformes',
+          shortDesc: 'Con encaje, pedrería y lazos, para actuaciones y ocasiones especiales.',
+          fullDesc: 'Vestidos y prendas de fiesta con encaje, pedrería y lazos. Cuéntanos la ocasión y el modelo que te gusta.',
+          options: ['Modelo', 'Tela y color', 'Adornos', 'Talla'],
+          photos: [['253', 'Encaje rojo con lazo y pedrería']]
         },
         {
           id: 'morrales-corbatas', name: 'Morrales, Corbatas y Pañoletas', category: 'Escolar y Didáctico',
           shortDesc: 'Complementos escolares con los colores y el logo de tu institución.',
           fullDesc: 'Morrales, corbatas y pañoletas para colegios, delegaciones y grupos, con los colores y el logo que necesites.',
           options: ['Logo o insignia', 'Colores', 'Medidas', 'Cantidad'],
-          photos: [['25', 'Morral con logo de El Parque']]
+          photos: [['25', 'Morral con logo de El Parque'], ['132', 'Morrales verdes de El Parque'], ['133', 'Morral Arriba Perú, con nombre']]
         },
         {
           id: 'juegos-educativos', name: 'Juegos Educativos en Tela', category: 'Escolar y Didáctico',
-          svgType: 'juegos-tela', paletteKey: 'escolar',
           shortDesc: 'Material didáctico en tela, según el tema y la actividad de cada docente.',
           fullDesc: 'Juegos y material didáctico en tela con letras, números, figuras o el tema que necesites para tu clase.',
-          options: ['Tema', 'Letras y números', 'Figuras y colores', 'Tamaño']
+          options: ['Tema', 'Letras y números', 'Figuras y colores', 'Tamaño'],
+          photos: [['134', 'Casita roja con puerta y ventana'], ['135', 'Casita azul con flores'], ['136', 'Casita verde y amarilla']]
         },
         {
-          id: 'manteleria', name: 'Centros de Mesa y Servilletas', category: 'Eventos y Mantelería',
-          svgType: 'manteleria', paletteKey: 'eventos',
-          shortDesc: 'Para ceremonias, celebraciones y eventos, en los colores que elijas.',
-          fullDesc: 'Centros de mesa y servilletas de tela para ceremonias, celebraciones y eventos, hechos a la medida de tus mesas.',
-          options: ['Colores del evento', 'Bordes y detalles', 'Medidas', 'Cantidad']
+          id: 'apli-noel', name: 'Aplicaciones de Papá Noel', category: 'Aplicaciones',
+          shortDesc: 'Figuras navideñas en tela acolchada, con contornos y detalles cosidos.',
+          fullDesc: 'Aplicaciones navideñas de Papá Noel en tela, con distintas caras, gorros y diseños. Dinos qué modelo te gusta o pide otro motivo.',
+          options: ['Modelo o motivo', 'Telas y colores', 'Tamaño', 'Cantidad'],
+          photos: [['33', 'Papá Noel gorro estampado'], ['45', 'Papá Noel gorro rojo'], ['01', 'Papá Noel en la chimenea'], ['14', 'Papá Noel de cuerpo entero'], ['37', 'Papá Noel gorro verde a cuadros'], ['34', 'Bota roja con Papá Noel'], ['09', 'Papá Noel gorro verde'], ['11', 'Papá Noel gorro con espirales'], ['12', 'Papá Noel gorro rojo con adornos'], ['08', 'Papá Noel gorro brillante'], ['124', 'Papá Noel con saco verde'], ['125', 'Papá Noel en chimenea a cuadros']]
+        },
+        {
+          id: 'apli-nieve', name: 'Aplicaciones de Muñecos de Nieve', category: 'Aplicaciones',
+          shortDesc: 'Muñecos de nieve en tela acolchada, con gorros y chalinas de varios colores.',
+          fullDesc: 'Aplicaciones navideñas de muñecos de nieve en tela, con distintos gorros, chalinas y poses. Dinos qué modelo te gusta o pide otro motivo.',
+          options: ['Modelo o motivo', 'Telas y colores', 'Tamaño', 'Cantidad'],
+          photos: [['36', 'Gorro y chalina verdes'], ['24', 'Muñeco patinando'], ['43', 'Sombrero de copa verde'], ['20', 'Sombrero rojo, saludando'], ['53', 'Sombrero guinda con espirales'], ['44', 'Cara con sombrero rojo'], ['42', 'Cara con gorro a rayas'], ['23', 'Muñequito con chaleco'], ['49', 'Muñequito sentado'], ['41', 'Sombrero verde a cuadros'], ['46', 'Sombrero rojo a cuadros'], ['13', 'Bota verde con muñeco de nieve'], ['126', 'Sombrero negro y chalina'], ['127', 'Muñequito con chaleco rojo'], ['128', 'Sentado, con chalina verde'], ['129', 'Sombrero rojo brillante']]
+        },
+        {
+          id: 'apli-adornos', name: 'Coronas, Campanas y Adornos', category: 'Aplicaciones',
+          shortDesc: 'Coronas, campanas, velas, flor de Navidad y más motivos navideños en tela.',
+          fullDesc: 'Aplicaciones con los adornos clásicos de Navidad en tela. Dinos qué modelo te gusta o pide otro motivo.',
+          options: ['Modelo o motivo', 'Telas y colores', 'Tamaño', 'Cantidad'],
+          photos: [['04', 'Flor de Navidad'], ['40', 'Corona navideña'], ['19', 'Campanas con lazo'], ['52', 'Árbol de Navidad'], ['56', 'Dos velas'], ['50', 'Bastón de caramelo'], ['39', 'Corona de tela brillante'], ['16', 'Campana con acebo'], ['38', 'Vela con lazo verde'], ['130', 'Bastón de caramelo a cuadros']]
+        },
+        {
+          id: 'apli-otros', name: 'Renos, Ángel y Casita', category: 'Aplicaciones',
+          shortDesc: 'Más personajes y figuras navideñas en tela acolchada.',
+          fullDesc: 'Aplicaciones de renos, ángel y casita navideña en tela. Dinos qué modelo te gusta o pide otro motivo.',
+          options: ['Modelo o motivo', 'Telas y colores', 'Tamaño', 'Cantidad'],
+          photos: [['31', 'Reno con chalina'], ['28', 'Reno blanco'], ['15', 'Ángel'], ['32', 'Casita navideña'], ['131', 'Cara de venadito']]
+        },
+        {
+          id: 'nav-munecos', name: 'Muñecos Navideños', category: 'Navidad',
+          shortDesc: 'Papá Noel, muñecos de nieve y renos para mesa, sala o vitrina.',
+          fullDesc: 'Muñecos navideños hechos a mano para decorar mesas, salas y vitrinas. Dinos qué personaje te gusta o pide otro.',
+          options: ['Modelo o motivo', 'Telas y colores', 'Tamaño', 'Cantidad'],
+          photos: [['158', 'Muñeco de nieve chef'], ['159', 'Papá Noel con farol'], ['160', 'Papá Noel con arbolito'], ['161', 'Reno con arbolito rojo'], ['162', 'Muñeco de nieve con arbolito'], ['163', 'Muñeco de nieve con bastón'], ['164', 'Torre de muñecos de nieve'], ['165', 'Muñeco de nieve con sombrero negro'], ['166', 'Muñeco de nieve con sombrero rojo'], ['167', 'Papá Noel sentado'], ['168', 'Papá Noel con regalo'], ['169', 'Muñecos de nieve con chalina']]
+        },
+        {
+          id: 'nav-colgantes', name: 'Colgantes y Toalleros Navideños', category: 'Navidad',
+          shortDesc: 'Adornos para puertas y paredes, y toalleros para la cocina.',
+          fullDesc: 'Colgantes para puertas y paredes, lunas decoradas y toalleros navideños con sus personajes.',
+          options: ['Modelo o motivo', 'Telas y colores', 'Tamaño', 'Cantidad'],
+          photos: [['170', 'Trío Feliz Navidad'], ['171', 'Trío con osito'], ['172', 'Muñeco de nieve con sombrero alto'], ['173', 'Papá Noel con lazo'], ['174', 'Luna roja con Papá Noel'], ['175', 'Luna blanca con osito'], ['176', 'Luna roja con osito'], ['177', 'Dos lunas colgantes'], ['178', 'Colgantes con lazo'], ['179', 'Escalera navideña'], ['180', 'Toallero Papá Noel rojo'], ['181', 'Toallero Papá Noel verde'], ['182', 'Toallero muñeco de nieve']]
+        },
+        {
+          id: 'nav-banderines', name: 'Banderines Navideños', category: 'Navidad',
+          shortDesc: 'Banderines de Feliz Navidad con figuras aplicadas, para puerta o pared.',
+          fullDesc: 'Banderines con figuras acolchadas, ribete y pompón, para colgar en puertas, paredes y aulas.',
+          options: ['Figura', 'Texto', 'Colores', 'Medidas', 'Cantidad'],
+          photos: [['183', 'Papá Noel y muñeco de nieve'], ['184', 'Cara de Papá Noel'], ['185', 'Pareja Noel'], ['186', 'Papá Noel en la chimenea'], ['187', 'Estrella y muñeco de nieve'], ['188', 'Estrella con gorro'], ['189', 'Muñeco de nieve y renos']]
+        },
+        {
+          id: 'nav-prendas', name: 'Gorros, Chalinas y Capas Navideñas', category: 'Navidad',
+          shortDesc: 'Para actuaciones, coros y eventos, con nombre si lo deseas.',
+          fullDesc: 'Gorros, chalinas, capas y chalecos navideños para actuaciones escolares, coros y eventos. Se pueden bordar con nombre.',
+          options: ['Prenda', 'Figura', 'Nombre', 'Colores', 'Talla', 'Cantidad'],
+          photos: [['190', 'Capa y gorro rojos'], ['191', 'Chaleco con muñeco de nieve'], ['192', 'Capa con muñeco de nieve'], ['193', 'Chaleco con arbolito'], ['194', 'Chalina Papá Noel'], ['195', 'Chalina muñeco de nieve'], ['196', 'Chalina roja y verde'], ['197', 'Gorros con texto'], ['198', 'Gorros verdes con nombre'], ['199', 'Chalinas con nombre']]
+        },
+        {
+          id: 'nav-arreglos', name: 'Arreglos y Manteles Navideños', category: 'Navidad',
+          shortDesc: 'Arreglos con velas y flores, y manteles para la mesa de Nochebuena.',
+          fullDesc: 'Arreglos de mesa con velas, piñas y flores de Navidad, y manteles con aplicaciones.',
+          options: ['Tipo de arreglo o mantel', 'Colores', 'Medidas', 'Cantidad'],
+          photos: [['200', 'Arreglo con velas y estrellas'], ['201', 'Arreglo con dos velas'], ['202', 'Arreglo de flores rojas'], ['203', 'Arbolito decorado'], ['204', 'Adorno con estrella'], ['205', 'Mantel ovalado con flores'], ['206', 'Mantel rectangular con flores']]
+        },
+        {
+          id: 'bolsos-playa', name: 'Bolsos Playeros Decorados', category: 'Bolsos y Bolsas',
+          shortDesc: 'Con conchas, borlas, encajes y cuentas. Cada bolso es diferente.',
+          fullDesc: 'Bolsos y carteras decorados a mano con conchas, borlas, encajes y cuentas. Dinos qué estilo te gusta.',
+          options: ['Tamaño', 'Color', 'Adornos', 'Asas'],
+          photos: [['207', 'Celeste con borlas'], ['208', 'Beige con borlas'], ['209', 'Conchas y pompones'], ['210', 'Encaje y conchitas'], ['211', 'Conchas y estrella de mar'], ['212', 'Medallón de cuentas'], ['213', 'Tejido azul con conchas'], ['214', 'Tejido marrón con conchas'], ['215', 'Tejido con cuentas de madera'], ['216', 'Cartera media luna con conchitas'], ['217', 'Cartera macramé'], ['218', 'Asa redonda con flor'], ['219', 'Tejido con encaje'], ['220', 'Tejido con caracolas y perlas']]
+        },
+        {
+          id: 'bolsas-publicitarias', name: 'Bolsas con Logo', category: 'Bolsos y Bolsas',
+          shortDesc: 'Bolsas reutilizables para empresas, campañas e instituciones.',
+          fullDesc: 'Bolsas de tela con el logo de tu empresa, campaña o institución. Prácticas para eventos y regalos.',
+          options: ['Logo', 'Color', 'Tipo de asa', 'Medidas', 'Cantidad'],
+          photos: [['221', 'Club de Leones · 0% plástico'], ['222', 'Agua es Progreso'], ['223', 'Azul con logos']]
+        },
+        {
+          id: 'cojines', name: 'Cojines Decorativos', category: 'Hogar y Eventos',
+          shortDesc: 'Con borlas, bordados, tejidos y estampados para sala o terraza.',
+          fullDesc: 'Cojines con borlas, encajes, tejidos y estampados. Elige el estilo y los colores de tu sala o terraza.',
+          options: ['Tela y estilo', 'Colores', 'Borlas o ribete', 'Medidas', 'Cantidad'],
+          photos: [['224', 'Franjas y pompones'], ['225', 'Red tejida'], ['226', 'Flecos y cuentas'], ['227', 'Blanco labrado con borlas'], ['228', 'Blanco con textura y borlas'], ['229', 'Beige con motivos y borlas'], ['230', 'Bordado crema'], ['231', 'Bordado al pie'], ['232', 'Par floral con borlas'], ['233', 'Par blanco con borlas'], ['234', 'Estampado marino']]
+        },
+        {
+          id: 'toallas', name: 'Toallas con Aplicaciones', category: 'Hogar y Eventos',
+          shortDesc: 'Juegos de toallas con cintas, encajes y telas decorativas.',
+          fullDesc: 'Juegos de toallas con cintas, encajes y telas aplicadas. Un regalo útil para bodas, bebés y aniversarios.',
+          options: ['Color de toalla', 'Cinta o encaje', 'Piezas del juego', 'Nombre', 'Presentación'],
+          photos: [['235', 'Azul con cuadritos y encaje'], ['236', 'Guinda a cuadros'], ['237', 'Marrón a cuadros'], ['238', 'Beige a cuadros'], ['239', 'Blanco con cinta rosada'], ['240', 'Juegos para regalo'], ['241', 'Con cinta de letras'], ['242', 'Con cinta de trencitos'], ['243', 'Blanco con encaje'], ['244', 'Rombos con encaje'], ['245', 'Juegos en tonos beige']]
+        },
+        {
+          id: 'secadores', name: 'Secadores de Cocina', category: 'Hogar y Eventos',
+          shortDesc: 'Con chef bordado y franja de color.',
+          fullDesc: 'Secadores de cocina a cuadros con franja de color y chef bordado. Para el hogar, regalos o negocios de comida.',
+          options: ['Color de franja', 'Bordado o texto', 'Cantidad'],
+          photos: [['246', 'Cinco colores'], ['247', 'Chef bordado en varios colores'], ['248', 'Franja marrón'], ['249', 'Secadores surtidos']]
+        },
+        {
+          id: 'manteleria', name: 'Centros de Mesa, Individuales y Servilletas', category: 'Hogar y Eventos',
+          shortDesc: 'Individuales, caminos y centros de mesa en los colores que elijas.',
+          fullDesc: 'Centros de mesa, individuales, caminos y servilletas de tela para tu hogar, ceremonias y eventos, a la medida de tus mesas.',
+          options: ['Colores del evento', 'Bordes y detalles', 'Medidas', 'Cantidad'],
+          photos: [['250', 'Individuales de encaje'], ['251', 'Camino de mesa turquesa'], ['252', 'Camino de mesa con ribete']]
         }
       ];
 
